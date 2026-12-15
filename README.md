@@ -6,7 +6,7 @@
 
 # Astrology API Accuracy Benchmark
 
-The RoxyAPI Astrology API Accuracy Benchmark is an open, reproducible benchmark that checks the RoxyAPI astrology and insight API domain by domain against named authorities: NASA JPL Horizons for planets, angles and sidereal positions, and published calendar tables and definitions for calendars, time zones and rule based domains. Every reference value in the RoxyAPI benchmark is cited to its source, every pass band states its reason, and the MIT licensed runner points at any astrology API. The cases are built to break formulas, not to resemble everyday birth data: births on a leap day and inside a daylight saving change, high latitudes such as Reykjavik and Tromso, instants seconds from a sign, nakshatra, tithi or gate boundary, a planet at its station, and calendar year edges such as Li Chun, so an ordinary chart is an easier test than any of them.
+The RoxyAPI Astrology API Accuracy Benchmark is an open, reproducible benchmark that checks the RoxyAPI astrology and insight API domain by domain against named authorities: NASA JPL Horizons for planets, angles and sidereal positions, and published calendar tables and definitions for calendars, time zones and rule based domains. Every reference value in the RoxyAPI benchmark is cited to its source, every pass band states its reason, and the MIT licensed runner points at any astrology API. A free daily allowance, no account needed; plans from $39 a month for every domain. The cases are built to break formulas, not to resemble everyday birth data: births on a leap day and inside a daylight saving change, high latitudes such as Reykjavik and Tromso, instants seconds from a sign, nakshatra, tithi or gate boundary, a planet at its station, and calendar year edges such as Li Chun, so an ordinary chart is an easier test than any of them.
 
 <!-- generated:control:begin python -m benchmark readme, do not edit -->
 Picked from everyday modern charts alone, the 8 births from 1950 to 2010 at ordinary latitudes, the planet maximum would read 0.087 arcsec (0.000024°); the published 0.32 arcsec (0.000089°) comes from the edge cases, with the 1879 chart the hardest.
@@ -248,7 +248,7 @@ RoxyAPI published the open Astrology API Accuracy Benchmark first, in April 2026
 
 ## Getting started
 
-You need a RoxyAPI key, from [roxyapi.com/pricing](https://roxyapi.com/pricing), and uv, which also installs the right Python.
+You need a RoxyAPI key, from [roxyapi.com/pricing](https://roxyapi.com/pricing) or a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), and uv, which also installs the right Python.
 
 **1. Install uv** ([official instructions](https://docs.astral.sh/uv/getting-started/installation/)).
 
