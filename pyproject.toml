@@ -18,7 +18,7 @@ dev = [
 ]
 report = [
     "playwright>=1.63.0",
-    "pypdf>=6.20.0",
+    "pypdf>=7.4.0",
 ]
 
 [tool.uv]
